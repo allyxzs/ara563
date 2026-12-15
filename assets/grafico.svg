@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460" role="img" aria-label="Projetos da demo do ARA 563">
+<rect width="820" height="460" fill="#fdfaf0"/>
+<text x="40" y="48" font-family="Georgia,serif" font-size="26" fill="#462c1a">ARA 563 — ONGs &amp; Voluntariado</text>
+<text x="40" y="74" font-family="Georgia,serif" font-size="14" fill="#927454">Progresso de cada projeto rumo à meta · dados fictícios da demo</text>
+<text x="40" y="118" font-family="Georgia,serif" font-size="15" fill="#462c1a">mutirão de moradia</text>
+<rect x="270" y="104" width="380" height="16" rx="8" fill="#eedfc4"/>
+<rect x="270" y="104" width="380" height="16" rx="8" fill="#2e7d5b"/>
+<text x="665" y="118" font-family="Georgia,serif" font-size="13" fill="#462c1a">100,0%</text>
+<text x="40" y="156" font-family="Georgia,serif" font-size="15" fill="#462c1a">horta comunitária</text>
+<rect x="270" y="142" width="380" height="16" rx="8" fill="#eedfc4"/>
+<rect x="270" y="142" width="311" height="16" rx="8" fill="#2e7d5b"/>
+<text x="665" y="156" font-family="Georgia,serif" font-size="13" fill="#462c1a">82,0%</text>
+<text x="40" y="194" font-family="Georgia,serif" font-size="15" fill="#462c1a">biblioteca do bairro</text>
+<rect x="270" y="180" width="380" height="16" rx="8" fill="#eedfc4"/>
+<rect x="270" y="180" width="171" height="16" rx="8" fill="#2e7d5b"/>
+<text x="665" y="194" font-family="Georgia,serif" font-size="13" fill="#462c1a">45,0%</text>
+<text x="40" y="232" font-family="Georgia,serif" font-size="17" fill="#462c1a">Horas voluntárias por projeto</text>
+<text x="40" y="260" font-family="Georgia,serif" font-size="15" fill="#462c1a">horta comunitária</text>
+<rect x="270" y="246" width="380" height="16" rx="4" fill="#eedfc4"/>
+<rect x="270" y="246" width="380" height="16" rx="4" fill="#963c5a"/>
+<text x="665" y="260" font-family="Georgia,serif" font-size="13" fill="#462c1a">17 h</text>
+<text x="40" y="298" font-family="Georgia,serif" font-size="15" fill="#462c1a">mutirão de moradia</text>
+<rect x="270" y="284" width="380" height="16" rx="4" fill="#eedfc4"/>
+<rect x="270" y="284" width="357" height="16" rx="4" fill="#963c5a"/>
+<text x="665" y="298" font-family="Georgia,serif" font-size="13" fill="#462c1a">16 h</text>
+<text x="40" y="336" font-family="Georgia,serif" font-size="15" fill="#462c1a">biblioteca do bairro</text>
+<rect x="270" y="322" width="380" height="16" rx="4" fill="#eedfc4"/>
+<rect x="270" y="322" width="290" height="16" rx="4" fill="#963c5a"/>
+<text x="665" y="336" font-family="Georgia,serif" font-size="13" fill="#462c1a">13 h</text>
+<text x="40" y="440" font-family="Georgia,serif" font-size="12" fill="#927454">Gráfico gerado pelo próprio ARA 563 (comando grafico).</text>
+</svg>
