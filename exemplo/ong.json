@@ -1,0 +1,42 @@
+{
+  "projetos": [
+    {
+      "nome": "horta comunitária",
+      "meta": 12000,
+      "arrecadado": 9840,
+      "prazo": "2027-02-28"
+    },
+    {
+      "nome": "biblioteca do bairro",
+      "meta": 8000,
+      "arrecadado": 3600,
+      "prazo": "2027-03-31"
+    }
+  ],
+  "doadores": [
+    {
+      "nome": "família Lima",
+      "valorMensal": 150,
+      "desde": "2026-03-01"
+    },
+    {
+      "nome": "padaria do Zé",
+      "valorMensal": 300,
+      "desde": "2026-06-15"
+    }
+  ],
+  "escalas": [
+    {
+      "voluntario": "Ana",
+      "projeto": "horta comunitária",
+      "data": "2026-12-13",
+      "horas": 4
+    },
+    {
+      "voluntario": "Pedro",
+      "projeto": "biblioteca do bairro",
+      "data": "2026-12-14",
+      "horas": 3
+    }
+  ]
+}
